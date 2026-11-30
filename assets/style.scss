@@ -90,6 +90,22 @@
 :root[data-theme="light"] { @include theme-light; }
 :root[data-theme="dark"]  { @include theme-dark; }
 
+// Light/dark image pairs: show the light one by default, swap for dark.
+// Mirrors the theme paths above (explicit data-theme wins; Auto follows the OS).
+.img-dark { display: none; }
+
+:root[data-theme="dark"] {
+  .img-light { display: none; }
+  .img-dark { display: block; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    .img-light { display: none; }
+    .img-dark { display: block; }
+  }
+}
+
 html {
   font-size: 100%;
   height: 100%;

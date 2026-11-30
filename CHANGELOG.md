@@ -18,6 +18,9 @@ Types of changes:
 
 ### Added
 
+- `_drafts/estate-steering-and-orchestration.md`: unpublished draft on the qte77 estate lineage and
+  steering model, with a light/dark image pair (`images/estate-lineage-{light,dark}.svg`) and
+  `.img-light`/`.img-dark` rules in `assets/style.scss` that follow the theme toggle.
 - **Agent-native discovery at the origin root** — makes the estate's live agent-native demo (agenthud)
   discoverable and machine-readable to AI crawlers/scanners (e.g. ora.ai):
   - `/.well-known/agent-card.json` — A2A Agent Card (skills + the live `/a2a` interface), served via a

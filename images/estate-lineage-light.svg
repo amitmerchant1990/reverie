@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 824" width="1260" height="824" role="img" aria-labelledby="t d">
+<title id="t">qte77 estate lineage, 2025 to 2026</title>
+<desc id="d">Left-to-right timeline in five lanes (eval/research, spec/context engineering, plugins/loops, orchestrators/fetchers, steering) from the January 2025 eval repos through the CABIO concept (2025-07-07) and RAPID-spec-forge-legacy (created 2026-02-26 as CABIO-test), claude-code-plugins and ralph-loop-cc-tdd-wt-vibe-kanban-template, the polyforge-orchestrator, office-forge-orchestrator, doc-pipeline-engine and polyfetch-scrape repos, to the qte77 operating model. Dashed outlines mark archived repos. Dates are repo creation dates unless stated.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:11px;fill:#1f2328}.m{font-size:10px;fill:#59636e}.h{font-size:11px;font-weight:700;fill:#1f2328}.l{font-size:12px;font-weight:700;fill:#1f2328}</style>
+<defs><marker id="a0" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="#59636e"/></marker></defs>
+<rect width="1260" height="824" fill="#ffffff"/>
+<text x="20" y="28" style="font-size:16px;font-weight:700;fill:#1f2328">Estate lineage 2025 to 2026</text>
+<text x="20" y="46" class="m">Repo creation dates (GitHub API, verified 2026-11-30) unless noted. Dashed = archived. Arrows = carry-forward per docs/lineage.md.</text>
+<rect x="0" y="84" width="1260" height="134" fill="#f6f8fa"/>
+<rect x="0" y="84" width="5" height="134" fill="#0969da"/>
+<text x="16" y="106" class="l">Eval / research</text>
+<line x1="190" y1="106" x2="1240" y2="106" stroke="#d0d7de"/>
+<rect x="0" y="218" width="5" height="134" fill="#8250df"/>
+<text x="16" y="240" class="l">Spec / context engineering</text>
+<line x1="190" y1="240" x2="1240" y2="240" stroke="#d0d7de"/>
+<rect x="0" y="352" width="1260" height="134" fill="#f6f8fa"/>
+<rect x="0" y="352" width="5" height="134" fill="#1a7f37"/>
+<text x="16" y="374" class="l">Plugins / loops</text>
+<line x1="190" y1="374" x2="1240" y2="374" stroke="#d0d7de"/>
+<rect x="0" y="486" width="5" height="134" fill="#bc4c00"/>
+<text x="16" y="508" class="l">Orchestrators / fetchers</text>
+<line x1="190" y1="508" x2="1240" y2="508" stroke="#d0d7de"/>
+<rect x="0" y="620" width="1260" height="134" fill="#f6f8fa"/>
+<rect x="0" y="620" width="5" height="134" fill="#bf3989"/>
+<text x="16" y="642" class="l">Steering</text>
+<line x1="190" y1="642" x2="1240" y2="642" stroke="#d0d7de"/>
+<line x1="200" y1="84" x2="200" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="203" y="78" class="m">Jan 2025</text>
+<line x1="320" y1="84" x2="320" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="323" y="78" class="m">Apr</text>
+<line x1="440" y1="84" x2="440" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="443" y="78" class="m">Jul</text>
+<line x1="560" y1="84" x2="560" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="563" y="78" class="m">Oct</text>
+<line x1="680" y1="84" x2="680" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="683" y="78" class="m">Jan 2026</text>
+<line x1="800" y1="84" x2="800" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="803" y="78" class="m">Apr</text>
+<line x1="920" y1="84" x2="920" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="923" y="78" class="m">Jul</text>
+<line x1="1040" y1="84" x2="1040" y2="754" stroke="#d0d7de" stroke-dasharray="1 4"/>
+<text x="1043" y="78" class="m">Oct</text>
+<circle cx="200.0" cy="106" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle cx="201.3" cy="106" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle cx="204.0" cy="106" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle cx="224.0" cy="106" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle cx="494.7" cy="106" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="2"/>
+<circle cx="769.3" cy="106" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="2"/>
+<circle cx="997.3" cy="106" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="2"/>
+<circle cx="1000.0" cy="106" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="2"/>
+<circle cx="448.0" cy="240" r="4.5" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+<circle cx="753.3" cy="240" r="4.5" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+<circle cx="392.0" cy="374" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<circle cx="702.7" cy="374" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<circle cx="748.0" cy="374" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<circle cx="781.3" cy="508" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="2"/>
+<circle cx="794.7" cy="508" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="2"/>
+<circle cx="825.3" cy="508" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="2"/>
+<circle cx="829.3" cy="508" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="2"/>
+<circle cx="918.7" cy="642" r="4.5" fill="#bf3989" stroke="#bf3989" stroke-width="2"/>
+<circle cx="934.7" cy="642" r="4.5" fill="#bf3989" stroke="#bf3989" stroke-width="2"/>
+<path d="M738,276 L745,276" fill="none" stroke="#59636e" stroke-width="1.4" marker-end="url(#a0)"/>
+<path d="M783,300 L783,384" fill="none" stroke="#59636e" stroke-width="1.4" marker-end="url(#a0)"/>
+<path d="M974,276 L1040,276 L1040,506 L988,506 L988,518" fill="none" stroke="#59636e" stroke-width="1.4" marker-end="url(#a0)"/>
+<path d="M949,600 L949,652" fill="none" stroke="#59636e" stroke-width="1.4" marker-end="url(#a0)"/>
+<rect x="194.0" y="118" width="216" height="96" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="204.0" y="135" class="h">2025 eval roots</text>
+<text x="204.0" y="159" class="m">2025-01-01</text><text x="276.0" y="159" class="t">LM-Py-REP-Loop-legacy</text>
+<text x="204.0" y="175" class="m">2025-01-02</text><text x="276.0" y="175" class="t">HybridRAG-eval</text>
+<text x="204.0" y="191" class="m">2025-01-04</text><text x="276.0" y="191" class="t">VisAgent-Proto</text>
+<text x="204.0" y="207" class="m">2025-01-19</text><text x="276.0" y="207" class="t">Agents-eval</text>
+<rect x="488.66666666666663" y="118" width="267" height="32" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="498.66666666666663" y="139" class="m">2025-08-12</text><text x="570.6666666666666" y="139" class="t">agentic-market-research-to-gtm</text>
+<rect x="763.3333333333333" y="118" width="199" height="32" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="773.3333333333333" y="139" class="m">2026-03-08</text><text x="845.3333333333333" y="139" class="t">ai-agents-research</text>
+<rect x="991.3333333333334" y="118" width="261" height="48" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="1001.3333333333334" y="139" class="m">2026-08-29</text><text x="1073.3333333333335" y="139" class="t">agentic-grounded-persona-eval</text>
+<text x="1001.3333333333334" y="155" class="m">2026-09-01</text><text x="1073.3333333333335" y="155" class="t">agentic-signal-to-concept</text>
+<rect x="442.0" y="252" width="296" height="48" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="452.0" y="269" class="h">CABIO concept coined</text>
+<text x="452.0" y="293" class="m">2025-07-07</text><text x="524.0" y="293" class="t">context-engineering-template-legacy</text>
+<rect x="747.3333333333334" y="252" width="227" height="48" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="757.3333333333334" y="269" class="h">CABIO-named repo (2026)</text>
+<text x="757.3333333333334" y="293" class="m">2026-02-26</text><text x="829.3333333333334" y="293" class="t">RAPID-spec-forge-legacy</text>
+<rect x="386.0" y="386" width="187" height="32" rx="5" fill="#ffffff" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="396.0" y="407" class="m">2025-05-25</text><text x="468.0" y="407" class="t">gha-ai-changelog</text>
+<rect x="696.6666666666666" y="386" width="330" height="48" rx="5" fill="#ffffff" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="706.6666666666666" y="407" class="m">2026-01-18</text><text x="778.6666666666666" y="407" class="t">ralph-loop-cc-tdd-wt-vibe-kanban-template</text>
+<text x="706.6666666666666" y="423" class="m">2026-02-22</text><text x="778.6666666666666" y="423" class="t">claude-code-plugins</text>
+<rect x="775.3333333333334" y="520" width="238" height="80" rx="5" fill="#ffffff" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="785.3333333333334" y="541" class="m">2026-03-17</text><text x="857.3333333333334" y="541" class="t">polyforge-orchestrator</text>
+<text x="785.3333333333334" y="557" class="m">2026-03-27</text><text x="857.3333333333334" y="557" class="t">office-forge-orchestrator</text>
+<text x="785.3333333333334" y="573" class="m">2026-04-20</text><text x="857.3333333333334" y="573" class="t">doc-pipeline-engine</text>
+<text x="785.3333333333334" y="589" class="m">2026-04-23</text><text x="857.3333333333334" y="589" class="t">polyfetch-scrape</text>
+<rect x="912.6666666666666" y="654" width="238" height="48" rx="5" fill="#ffffff" stroke="#bf3989" stroke-width="1.4"/>
+<text x="922.6666666666666" y="675" class="m">2026-06-30</text><text x="994.6666666666666" y="675" class="t">qte77 operating-model.md</text>
+<text x="922.6666666666666" y="691" class="m">2026-07-12</text><text x="994.6666666666666" y="691" class="t">qte77 goal operating loop</text>
+<text x="20" y="776" class="m">Steering lane: org steering repos (private, created 2026-08-23 and 2026-09-17) are not named. The 2026-06-30 and 2026-07-12 dates are when the doc and loop landed in qte77 (git history), not repo creation.</text>
+<text x="20" y="792" class="m">RAPID-spec-forge-legacy is the CABIO-test repo renamed; it was created in 2026. The CABIO concept itself dates from 2025-07-07 (context-engineering-template-legacy).</text>
+</svg>
